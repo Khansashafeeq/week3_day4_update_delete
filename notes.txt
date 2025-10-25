@@ -1,0 +1,4 @@
+Updated the grade of John Doe to A+.
+Updated the city of Jane Doe to Los Angeles.
+updateed the age of John Doe
+Deleted the record of Mike Brown because he graduated.
